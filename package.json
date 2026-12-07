@@ -39,7 +39,7 @@
     "globals": "^17.7.0",
     "path": "^0.12.7",
     "prettier": "^3",
-    "terser": "^5.14.2",
+    "terser": "^5.51.3",
     "url": "^0.11.4",
     "vite": "^8",
     "vue-eslint-parser": "^10.4.1"
